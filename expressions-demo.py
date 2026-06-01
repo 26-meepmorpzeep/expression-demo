@@ -1,45 +1,40 @@
-# Program: Expressions Demonstration
-# Author: Al Vincent Bisoña
-# Topic: Expressions (with variables & I/O)
+# Program: Personalized Expressions Demo
+# Author: Al Vincent B. Bisoña
+# Topic: Expressions (arithmetic, relational, input)
 
-# Expressions are combinations of values, variables, and operators
-# that Python evaluates to produce another value.
-# This program demonstrates arithmetic, combined, relational,
-# and input-based expressions.
+# Example 1: Arithmetic Expression
+# Motorcycle fuel calculation
+fuel_capacity = 5  # liters
+fuel_used = 2
+remaining_fuel = fuel_capacity - fuel_used
+print("Example 1: Remaining fuel =", remaining_fuel, "liters")
 
-# Example 1: Arithmetic Expressions
-x = 10      # variable assignment
-y = 3       # another variable
+# Example 2: Combined Expression
+# Gaming score calculation
+kills = 12
+assists = 5
+deaths = 3
+score = (kills * 2) + assists - deaths
+print("Example 2: Valorant score =", score)
 
-# Addition, subtraction, multiplication, division
-sum_result = x + y        # expression using +
-diff_result = x - y       # expression using -
-prod_result = x * y       # expression using *
-quot_result = x / y       # expression using /
+# Example 3: Relational Expression
+# Basketball points check
+points = 25
+print("Example 3: Did you score more than 20?", points > 20)
 
-print("Arithmetic Expressions:")
-print("x + y =", sum_result)
-print("x - y =", diff_result)
-print("x * y =", prod_result)
-print("x / y =", quot_result)
+# Example 4: Logical Expression
+# Cooking ingredient check
+eggs = 2
+milk = 1
+print("Example 4: Enough for an omelet?", eggs >= 2 and milk >= 1)
 
-# Example 2: Combined Expressions
-combined = (x + y) * (x - y)
-print("\nCombined Expression (x+y)*(x-y) =", combined)
-
-# Example 3: Relational Expressions
-print("\nRelational Expressions:")
-print("x > y =", x > y)
-print("x == y =", x == y)
-print("x != y =", x != y)
-
-
-# Example 4: Input-based Expression
+# Example 5: Input-based Expression
+# Music mood rating
 try:
-    user_num = int(input("\nEnter a number: "))
-    expression_result = (user_num + x) * y
-    print("Result of (user_num + x) * y =", expression_result)
+    mood = int(input("\nExample 5: Rate your mood (1-10): "))
+    print("Mood squared =", mood ** 2)  # arithmetic with input
+    print("Is mood above 7?", mood > 7) # relational with input
 except ValueError:
-    print("Invalid input! Please enter a whole number only.")
+    print("Invalid input! Please enter a number only.")
 
 # End of Program
